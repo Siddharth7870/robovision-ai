@@ -1,0 +1,49 @@
+Aapke project mein React frontend aur Python AI backend alag-alag run honge, isliye VS Code mein do terminals use karenge.
+Step 1: React website run karein
+
+
+
+1. VS Code mein Terminal open karein
+
+Menu mein Terminal → New Terminal par click karein.
+
+
+
+2. Ye command run karein
+
+Aapka terminal agar Robotic Website folder mein hai:
+cd ai-robotic-vision
+npm run dev
+
+
+Agar terminal pehle se ai-robotic-vision folder mein hai, to sirf npm run dev likhein.
+
+
+
+3. Browser mein website kholein
+
+Terminal mein jo Local URL aaye, us par click karein. Aam taur par:
+
+http://localhost:5173/
+
+Agar dashboard khul gaya, frontend successfully run ho gaya!
+
+
+
+Step 2: AI backend run karein
+Frontend wala terminal band mat karna. Ab Terminal ke paas + button dabakar ek naya terminal kholein.
+
+Agar naya terminal Robotic Website folder mein hai, to ye commands ek-ek karke run karein:
+cd backend
+.\venv\Scripts\Activate.ps1
+python -m uvicorn main:app --reload
+
+
+Sahi chalne par output mein ye dikhega:
+Uvicorn running on http://127.0.0.1:8000
+Application startup complete.
+
+
+AI backend test karne ke liye browser mein http://127.0.0.1:8000/docs khol sakte hain.
+
+Dhyan dein: Dono terminals khule rehne chahiye—ek React ke liye, doosra Python backend ke liye.i

@@ -1,0 +1,6 @@
+1. पुराना environment बंद करें:
+deactivate
+
+
+2. Python 3.13 वाला environment activate करें:
+.\.venv313\Scripts\Activate.ps1
